@@ -1,0 +1,1 @@
+{"name":"nexus-ai","version":"1.0.0","scripts":{"start":"node --env-file-if-exists=.env server.js"},"engines":{"node":">=22.13"}}
